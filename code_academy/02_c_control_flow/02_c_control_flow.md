@@ -88,3 +88,52 @@ min = a < b ? a : b;
 
 ## Loops and Errors
 
+They are pretty similar to every other language. I will leave only examples that I can consider interesting or different.
+
+
+```c
+while (condition) {
+  // Statement(s)
+}
+```
+
+```c
+do {
+  // Statement(s)
+} while (condition);
+```
+
+```c
+for (int i = 0; i < 10; i++) {
+  printf("%d\n", i);
+}
+```
+
+```c
+while (tries < 50) {
+  scanf("%d", &guess);
+
+  if (guess == 8) {
+    break;
+  }
+
+  printf("Wrong guess, try again: ");
+  tries++;
+}
+```
+
+```c
+for (int i = 0; i < 10; i++) {
+  if (i % 2 == 0) {
+    continue;
+  }
+  printf("%d is odd\n", i);
+}
+```
+
+- There are 4 types of errors:
+
+  + Compile-time error ie: bad syntax
+  + Link-time error ie: using Main() instead of main()
+  + Run-time error ie: dividing by 0
+  + Logic error ie: infinite loops
